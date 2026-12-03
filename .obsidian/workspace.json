@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ADS/Essential Fundamentals.md",
+                "file": "9. RNN and Vanishing Gradients.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Essential Fundamentals"
+              "title": "9. RNN and Vanishing Gradients"
             }
           }
         ]
@@ -67,7 +67,7 @@
             }
           },
           {
-            "id": "3dfe53f9ab449133",
+            "id": "04533b935178f82d",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 574.83984375
   },
   "right": {
     "id": "95b052620344fc09",
@@ -93,25 +93,6 @@
         "id": "c5871939219fbe72",
         "type": "tabs",
         "children": [
-          {
-            "id": "d1faf9679545a27d",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "ADS/Essential Fundamentals.md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
           {
             "id": "bf46b3471ce23eba",
             "type": "leaf",
@@ -179,9 +160,28 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "0ef276a9d452ee2e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ADS/Essential Fundamentals.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -193,7 +193,6 @@
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
@@ -202,7 +201,27 @@
   },
   "active": "4335453be0006a80",
   "lastOpenFiles": [
+    "2. text vectorization techniques - Bag of Words (BoW), TF-IDF and Word Embeddings.md",
+    "9. RNN and Vanishing Gradients.md",
+    "6. Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks.md",
+    "4. Word2Vec and GloVe word embedding techniques.md",
+    "3. Part-of-Speech (POS) tagging and Named Entity Recognition (NER).md",
+    "1. steps involved in text preprocessing.md",
+    "Question.md",
+    "8. RNN and LSTM models using TensorFlow.md",
+    "7. building a neural network for text classification using TensorFlow.md",
+    "5. N-grams and Language Models.md",
+    "10. Differentiate between LSTM and GRU.md",
+    "12. RAG, Prompt Engineering and Few-Shot Learning.md",
+    "11. pretraining and fine-tuning processes of Large Language Models.md",
+    "Untitled",
+    "Gen AI/Text Processing steps.md",
     "ADS/Essential Fundamentals.md",
+    "Gen AI/text vectorization - Bag of Words (BoW), TF-IDF and Word Embeddings.md",
+    "Gen AI/Unknown.svg",
+    "Gen AI/Preliminary Notes.md",
+    "Gen AI",
+    "ADS/Untitled",
     "ADS"
   ]
 }

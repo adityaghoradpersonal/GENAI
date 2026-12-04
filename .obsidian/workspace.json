@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9. RNN and Vanishing Gradients.md",
+                "file": "GENAI/1. steps involved in text preprocessing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "9. RNN and Vanishing Gradients"
+              "title": "1. steps involved in text preprocessing"
             }
           }
         ]
@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,22 +198,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4335453be0006a80",
+  "active": "652ea2180a4793e5",
   "lastOpenFiles": [
-    "2. text vectorization techniques - Bag of Words (BoW), TF-IDF and Word Embeddings.md",
-    "9. RNN and Vanishing Gradients.md",
-    "6. Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks.md",
-    "4. Word2Vec and GloVe word embedding techniques.md",
-    "3. Part-of-Speech (POS) tagging and Named Entity Recognition (NER).md",
-    "1. steps involved in text preprocessing.md",
-    "Question.md",
-    "8. RNN and LSTM models using TensorFlow.md",
-    "7. building a neural network for text classification using TensorFlow.md",
-    "5. N-grams and Language Models.md",
-    "10. Differentiate between LSTM and GRU.md",
-    "12. RAG, Prompt Engineering and Few-Shot Learning.md",
-    "11. pretraining and fine-tuning processes of Large Language Models.md",
-    "Untitled",
+    "GENAI/Question.md",
+    "GENAI",
+    "GENAI/9. RNN and Vanishing Gradients.md",
+    "GENAI/2. text vectorization techniques - Bag of Words (BoW), TF-IDF and Word Embeddings.md",
+    "GENAI/6. Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks.md",
+    "GENAI/4. Word2Vec and GloVe word embedding techniques.md",
+    "GENAI/3. Part-of-Speech (POS) tagging and Named Entity Recognition (NER).md",
+    "GENAI/1. steps involved in text preprocessing.md",
+    "GENAI/8. RNN and LSTM models using TensorFlow.md",
+    "GENAI/7. building a neural network for text classification using TensorFlow.md",
+    "GENAI/5. N-grams and Language Models.md",
+    "GENAI/10. Differentiate between LSTM and GRU.md",
+    "GENAI/12. RAG, Prompt Engineering and Few-Shot Learning.md",
+    "GENAI/11. pretraining and fine-tuning processes of Large Language Models.md",
     "Gen AI/Text Processing steps.md",
     "ADS/Essential Fundamentals.md",
     "Gen AI/text vectorization - Bag of Words (BoW), TF-IDF and Word Embeddings.md",
